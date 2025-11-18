@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Remindme</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="app-card">
+        <header class="app-header">
+          <div class="logo" aria-hidden="true">R</div>
+          <div>
+            <p class="eyebrow">Phiên bản xem trước</p>
+            <h1>Remindme</h1>
+            <p class="tagline">
+              Ứng dụng ghi nhớ công việc đơn giản giúp bạn giữ nhịp công việc
+              mỗi ngày.
+            </p>
+          </div>
+        </header>
+
+        <form class="reminder-form" id="reminder-form">
+          <label class="field">
+            <span>Công việc cần làm</span>
+            <input
+              type="text"
+              name="title"
+              id="title"
+              placeholder="Ví dụ: Họp nhóm lúc 14h"
+              required
+            />
+          </label>
+          <label class="field">
+            <span>Ngày nhắc</span>
+            <input type="date" name="date" id="date" required />
+          </label>
+          <button type="submit">Thêm nhắc việc</button>
+        </form>
+
+        <section class="reminder-list" aria-live="polite">
+          <h2>Nhắc việc gần đây</h2>
+          <ul id="reminders"></ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
